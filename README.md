@@ -1,20 +1,18 @@
 
-<h2 align="center">Александр Плотников</h2>
-
-<h3 align="center">Backend Developer | Java / Spring Boot | C# / .NET</h3>
+<h2 align="center">Backend Developer | Java / Spring Boot | C# / .NET</h2>
 
 <p align="center">
-  Разрабатываю backend-сервисы с акцентом на надёжность, архитектуру и корректность работы с данными.
+  Разрабатываю backend-сервисы с акцентом на архитектуру, надёжность и работу с данными.
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Java_21-ED8B00?logo=openjdk&logoColor=white" alt="Java 21">
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?logo=springboot&logoColor=white" alt="Spring Boot">
-  <img src="https://img.shields.io/badge/C%23-512BD4?logo=dotnet&logoColor=white" alt="C#">
-  <img src="https://img.shields.io/badge/.NET_10-512BD4?logo=dotnet&logoColor=white" alt=".NET 10">
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/Kafka-231F20?logo=apachekafka&logoColor=white" alt="Kafka">
-  <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/Java_21-ED8B00?logo=openjdk&logoColor=white">
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?logo=springboot&logoColor=white">
+  <img src="https://img.shields.io/badge/C%23-512BD4?logo=dotnet&logoColor=white">
+  <img src="https://img.shields.io/badge/.NET_10-512BD4?logo=dotnet&logoColor=white">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white">
+  <img src="https://img.shields.io/badge/Kafka-231F20?logo=apachekafka&logoColor=white">
+  <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white">
 </p>
 
 ---
@@ -23,75 +21,60 @@
 
 Студент **Университета ИТМО**, направление «Разработка программного обеспечения».
 
-Разрабатываю backend-приложения на **Java / Spring Boot** и **C# / ASP.NET Core**. Интересуюсь распределёнными системами, микросервисной архитектурой, асинхронным взаимодействием и надёжной обработкой данных.
-
-В проектах уделяю особое внимание транзакционности, конкурентному доступу, безопасности и тестированию.
+Разрабатываю backend-приложения на **Java / Spring Boot** и **C# / ASP.NET Core**. Интересуюсь распределёнными системами, микросервисами, асинхронным взаимодействием и проектированием надёжных сервисов.
 
 ## Технологический стек
 
 | Направление | Технологии |
 |---|---|
-| **Backend** | Java 21, Spring Boot, Spring Data JPA, C#, .NET 10, ASP.NET Core, Dapper |
-| **Базы данных** | PostgreSQL, SQL, Hibernate, Liquibase, FluentMigrator |
-| **Интеграции** | REST API, gRPC, Apache Kafka, Redis |
-| **Безопасность** | Spring Security, OAuth 2.0, Keycloak, JWT, RBAC |
-| **Тестирование** | JUnit 5, xUnit, Testcontainers, интеграционные тесты |
-| **Инфраструктура** | Docker, Docker Compose, GitHub Actions, Git |
+| **Backend** | Java 21, Spring Boot, C#, .NET 10, ASP.NET Core |
+| **Data** | PostgreSQL, SQL, Hibernate, Spring Data JPA, Dapper |
+| **Интеграции** | REST API, Kafka, gRPC, Redis |
+| **Security** | OAuth 2.0, Keycloak, JWT, RBAC |
+| **Testing & DevOps** | JUnit 5, xUnit, Testcontainers, Docker, GitHub Actions |
 | **Архитектура** | Microservices, Clean / Hexagonal Architecture, SOLID, DDD, Transactional Outbox |
 
-## Основные проекты
+## Проекты
 
-### 🏦 ATM Backend — C# / ASP.NET Core
+### 🚗 [Car Dealership Platform](https://github.com/Alexandr-prog34/car-dealership-platform)
 
-Backend-сервис для управления банковскими счетами и денежными операциями.
+Микросервисный backend автосалона на **Java 21 / Spring Boot**.
 
-- REST API для счетов, пополнений, снятий, переводов и истории операций.
-- Транзакции PostgreSQL, блокировки строк и идемпотентность денежных операций.
-- Авторизация через Keycloak, JWT и RBAC, дополнительная проверка PIN.
-- Разделение на Domain, Application, Infrastructure и WebApi; unit- и интеграционные тесты, CI.
+- Сервисы Order и Storage с независимыми PostgreSQL.
+- Kafka, Transactional Outbox и идемпотентная обработка событий.
+- gRPC, Keycloak, JWT/RBAC, Liquibase и интеграционные тесты.
 
-`C#` · `.NET 10` · `ASP.NET Core` · `PostgreSQL` · `Dapper` · `Keycloak` · `Docker`
+`Java` · `Spring Boot` · `PostgreSQL` · `Kafka` · `gRPC` · `Docker`
 
-### 🚗 [Car Dealership Platform](https://github.com/Alexandr-prog34/car-dealership-platform) — Java / Spring Boot
+### 🏦 [ATM Backend](https://github.com/Alexandr-prog34/aspnet-atm-backend)
 
-Микросервисная backend-платформа для управления заказами и складом автосалона.
+Backend банковских операций на **C# / ASP.NET Core**.
 
-- Сервисы Order и Storage с независимыми базами PostgreSQL.
-- Асинхронное согласование заказов через Kafka, Transactional Outbox и идемпотентная обработка событий.
-- Синхронное взаимодействие через gRPC, авторизация с Keycloak и JWT.
-- Гексагональная архитектура, миграции Liquibase, интеграционные тесты с Testcontainers.
+- REST API для счетов, переводов и истории операций.
+- Транзакции PostgreSQL, блокировки строк и идемпотентность запросов.
+- Clean Architecture, Keycloak, JWT/RBAC, unit- и интеграционные тесты.
 
-`Java 21` · `Spring Boot` · `PostgreSQL` · `Kafka` · `gRPC` · `Keycloak` · `Docker`
+`C#` · `.NET 10` · `ASP.NET Core` · `PostgreSQL` · `Dapper` · `Docker`
 
-### 🎵 [AI Music Generator](https://github.com/Alexandr-prog34/Ai-Music-App) — Go
+### 🎵 [AI Music Generator](https://github.com/Alexandr-prog34/Ai-Music-App)
 
-Командный проект по асинхронной генерации музыки с использованием AI.
+Командный проект генерации музыки с AI. Отвечал за **backend на Go**.
 
-- Разработал backend-процесс обработки задач генерации.
-- Реализовал очередь задач через Redis и worker-процесс.
-- Интегрировал внешний API генерации музыки и обработку callback-ответов.
-- Организовал хранение задач и их состояний в PostgreSQL.
+- Асинхронная обработка задач через Redis и worker.
+- Интеграция с API генерации, обработка callbacks и хранение состояний в PostgreSQL.
 
 `Go` · `PostgreSQL` · `Redis` · `REST API` · `Docker`
 
-## Проекты на C++
+## C++ проекты
 
 | Проект | Описание |
 |---|---|
-| [Interpreter](https://github.com/Alexandr-prog34/Interpreter) | Интерпретатор языка с собственным лексером, парсером, AST и runtime |
-| [TaskScheduler](https://github.com/Alexandr-prog34/cpp-lazy-task-graph) | Планировщик вычислений с графом зависимостей и ленивым выполнением задач |
-| [UnrolledLinkedList-STL](https://github.com/Alexandr-prog34/UnrolledLinkedList-STL) | STL-совместимый контейнер с итераторами, аллокаторами и гарантиями безопасности исключений |
+| [Interpreter](https://github.com/Alexandr-prog34/Interpreter) | Интерпретатор с лексером, парсером, AST и runtime |
+| [TaskScheduler](https://github.com/Alexandr-prog34/TaskScheduler) | Ленивое выполнение задач с графом зависимостей |
+| [UnrolledLinkedList-STL](https://github.com/Alexandr-prog34/UnrolledLinkedList-STL) | STL-совместимый контейнер с итераторами и аллокаторами |
 
 ## Контакты
 
-<p align="center">
-  <a href="mailto:slender.0034@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact_me-EA4335?logo=gmail&logoColor=white" alt="Email">
-  </a>
-  <a href="https://t.me/Alexonshh">
-    <img src="https://img.shields.io/badge/Telegram-Message_me-26A5E4?logo=telegram&logoColor=white" alt="Telegram">
-  </a>
-  <a href="https://github.com/Alexandr-prog34">
-    <img src="https://img.shields.io/badge/GitHub-Alexandr--prog34-181717?logo=github&logoColor=white" alt="GitHub">
-  </a>
-</p>
+[![Telegram](https://img.shields.io/badge/Telegram-Contact-26A5E4?logo=telegram&logoColor=white)](https://t.me/Alexonshh)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?logo=gmail&logoColor=white)](mailto:slender.0034@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?logo=github&logoColor=white)](https://github.com/Alexandr-prog34)
