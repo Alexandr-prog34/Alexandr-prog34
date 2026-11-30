@@ -28,7 +28,7 @@
 | Направление | Технологии |
 |---|---|
 | **Backend** | Java 21, Spring Boot, C#, .NET 10, ASP.NET Core |
-| **Data** | PostgreSQL, SQL, Hibernate, Spring Data JPA, Dapper |
+| **Data** | PostgreSQL, SQL, MySQL, Hibernate, Spring Data JPA, EF Core, Dapper |
 | **Интеграции** | REST API, Kafka, gRPC, Redis |
 | **Security** | OAuth 2.0, Keycloak, JWT, RBAC |
 | **Testing & DevOps** | JUnit 5, xUnit, Testcontainers, Docker, GitHub Actions |
@@ -36,7 +36,7 @@
 
 ## Проекты
 
-###[Car Dealership Platform](https://github.com/Alexandr-prog34/car-dealership-platform)
+[Car Dealership Platform](https://github.com/Alexandr-prog34/car-dealership-platform)
 
 Микросервисный backend автосалона на **Java 21 / Spring Boot**.
 
@@ -46,7 +46,7 @@
 
 `Java` · `Spring Boot` · `PostgreSQL` · `Kafka` · `gRPC` · `Docker`
 
-###[ATM Backend](https://github.com/Alexandr-prog34/aspnet-atm-backend)
+[ATM Backend](https://github.com/Alexandr-prog34/aspnet-atm-backend)
 
 Backend банковских операций на **C# / ASP.NET Core**.
 
@@ -56,7 +56,7 @@ Backend банковских операций на **C# / ASP.NET Core**.
 
 `C#` · `.NET 10` · `ASP.NET Core` · `PostgreSQL` · `Dapper` · `Docker`
 
-###[AI Music Generator](https://github.com/Alexandr-prog34/Ai-Music-App)
+[AI Music Generator](https://github.com/Alexandr-prog34/Ai-Music-App)
 
 Командный проект генерации музыки с AI. Отвечал за **backend на Go**.
 
