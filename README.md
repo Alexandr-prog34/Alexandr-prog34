@@ -22,7 +22,6 @@
   <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white">
   <img src="https://img.shields.io/badge/Java_21-ED8B00?logo=openjdk&logoColor=white">
   <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?logo=springboot&logoColor=white">
-  <img src="https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white">
   <img src="https://img.shields.io/badge/Keycloak-4D4D4D?logo=keycloak&logoColor=white">
 </p>
 
