@@ -1,6 +1,4 @@
-<h2 align="center">Александр Плотников</h2>
-
-<h3 align="center">Backend Developer | C# / .NET | Java / Spring Boot</h3>
+<h3 align="left">Backend Developer | C# / .NET | Java / Spring Boot</h3>
 
 **Telegram:** [@Alexonshh](https://t.me/Alexonshh)  
 **Email:** slender.0034@gmail.com
